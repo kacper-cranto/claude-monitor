@@ -47,19 +47,26 @@ For technical details and design rationale, see [`docs/PRD.md`](docs/PRD.md).
 
 This project is **not** on the App Store and won't be – see [Disclaimer](#disclaimer) below for why. You build and sideload it yourself.
 
+Quick start:
+
 ```bash
 git clone https://github.com/kacper-cranto/claude-monitor.git
 cd claude-monitor
-open ClaudeMonitor.xcodeproj
+open ClaudeMonitor/ClaudeMonitor.xcodeproj
 ```
+
+Then follow **[SETUP.md](SETUP.md)** for step-by-step instructions on:
+- changing bundle IDs and App Group to your own
+- setting your Apple Developer Team
+- registering App Group in Developer Portal
+- adding required capabilities (App Groups, Keychain Sharing, Background Modes)
+- building and installing on iPhone + Apple Watch
 
 Requirements:
 - Xcode 16+
-- Apple Developer account (free Personal Team works; sideloaded builds expire in 7 days, paid account = 1 year)
-- iOS 17+ on the target device
-- watchOS 10+ for watch features
-
-In Xcode: set your Team in Signing & Capabilities for all three targets (iOS app, Widget Extension, watchOS app). Then Run.
+- Apple Developer account (free Personal Team works for sideload, paid required for App Groups and TestFlight)
+- iOS 18+ on the target device
+- watchOS 11+ for watch features
 
 ## Privacy
 

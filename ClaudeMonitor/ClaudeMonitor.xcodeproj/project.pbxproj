@@ -1,0 +1,882 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E774E1112FBBBDDB00A14A6B /* ClaudeMonitorWatch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = E774E1072FBBBDDA00A14A6B /* ClaudeMonitorWatch Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E774E11E2FBD920300A14A6B /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E7EAF6D72FBBA8F80009D048 /* WidgetKit.framework */; };
+		E774E11F2FBD920300A14A6B /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E7EAF6D92FBBA8F80009D048 /* SwiftUI.framework */; };
+		E774E12A2FBD920500A14A6B /* ClaudeMonitorWatchWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E774E11D2FBD920300A14A6B /* ClaudeMonitorWatchWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E7EAF6D82FBBA8F80009D048 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E7EAF6D72FBBA8F80009D048 /* WidgetKit.framework */; };
+		E7EAF6DA2FBBA8F80009D048 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E7EAF6D92FBBA8F80009D048 /* SwiftUI.framework */; };
+		E7EAF6E52FBBA8F90009D048 /* ClaudeMonitorWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E7EAF6D52FBBA8F80009D048 /* ClaudeMonitorWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E774E10F2FBBBDDB00A14A6B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E7EAF6992FBB3D5E0009D048 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E774E1062FBBBDDA00A14A6B;
+			remoteInfo = "ClaudeMonitorWatch Watch App";
+		};
+		E774E1282FBD920500A14A6B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E7EAF6992FBB3D5E0009D048 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E774E11C2FBD920300A14A6B;
+			remoteInfo = ClaudeMonitorWatchWidgetExtension;
+		};
+		E7EAF6E32FBBA8F90009D048 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E7EAF6992FBB3D5E0009D048 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E7EAF6D42FBBA8F80009D048;
+			remoteInfo = ClaudeMonitorWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E774E1152FBBBDDB00A14A6B /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				E774E1112FBBBDDB00A14A6B /* ClaudeMonitorWatch Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E774E12F2FBD920500A14A6B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E774E12A2FBD920500A14A6B /* ClaudeMonitorWatchWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7EAF6EA2FBBA8F90009D048 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E7EAF6E52FBBA8F90009D048 /* ClaudeMonitorWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		E774E1072FBBBDDA00A14A6B /* ClaudeMonitorWatch Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ClaudeMonitorWatch Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E774E11D2FBD920300A14A6B /* ClaudeMonitorWatchWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ClaudeMonitorWatchWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E774E1322FBD9AC400A14A6B /* ClaudeMonitorWatchWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ClaudeMonitorWatchWidgetExtension.entitlements; sourceTree = "<group>"; };
+		E7EAF6A12FBB3D5E0009D048 /* ClaudeMonitor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClaudeMonitor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E7EAF6D52FBBA8F80009D048 /* ClaudeMonitorWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ClaudeMonitorWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E7EAF6D72FBBA8F80009D048 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		E7EAF6D92FBBA8F80009D048 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		E7EAF6EC2FBBB7200009D048 /* ClaudeMonitorWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ClaudeMonitorWidgetExtension.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E774E12B2FBD920500A14A6B /* Exceptions for "ClaudeMonitorWatchWidget" folder in "ClaudeMonitorWatchWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E774E11C2FBD920300A14A6B /* ClaudeMonitorWatchWidgetExtension */;
+		};
+		E774E1A22FBF3C6100A14A6B /* Exceptions for "ClaudeMonitor" folder in "ClaudeMonitor" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E7EAF6A02FBB3D5E0009D048 /* ClaudeMonitor */;
+		};
+		E7EAF6E62FBBA8F90009D048 /* Exceptions for "ClaudeMonitorWidget" folder in "ClaudeMonitorWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E7EAF6D42FBBA8F80009D048 /* ClaudeMonitorWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		E774E1082FBBBDDA00A14A6B /* ClaudeMonitorWatch Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "ClaudeMonitorWatch Watch App";
+			sourceTree = "<group>";
+		};
+		E774E1202FBD920300A14A6B /* ClaudeMonitorWatchWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E774E12B2FBD920500A14A6B /* Exceptions for "ClaudeMonitorWatchWidget" folder in "ClaudeMonitorWatchWidgetExtension" target */,
+			);
+			path = ClaudeMonitorWatchWidget;
+			sourceTree = "<group>";
+		};
+		E7EAF6A32FBB3D5E0009D048 /* ClaudeMonitor */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E774E1A22FBF3C6100A14A6B /* Exceptions for "ClaudeMonitor" folder in "ClaudeMonitor" target */,
+			);
+			path = ClaudeMonitor;
+			sourceTree = "<group>";
+		};
+		E7EAF6DB2FBBA8F80009D048 /* ClaudeMonitorWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E7EAF6E62FBBA8F90009D048 /* Exceptions for "ClaudeMonitorWidget" folder in "ClaudeMonitorWidgetExtension" target */,
+			);
+			path = ClaudeMonitorWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E774E1042FBBBDDA00A14A6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E774E11A2FBD920300A14A6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E774E11F2FBD920300A14A6B /* SwiftUI.framework in Frameworks */,
+				E774E11E2FBD920300A14A6B /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7EAF69E2FBB3D5E0009D048 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7EAF6D22FBBA8F80009D048 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E7EAF6DA2FBBA8F80009D048 /* SwiftUI.framework in Frameworks */,
+				E7EAF6D82FBBA8F80009D048 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E7EAF6982FBB3D5E0009D048 = {
+			isa = PBXGroup;
+			children = (
+				E774E1322FBD9AC400A14A6B /* ClaudeMonitorWatchWidgetExtension.entitlements */,
+				E7EAF6EC2FBBB7200009D048 /* ClaudeMonitorWidgetExtension.entitlements */,
+				E7EAF6A32FBB3D5E0009D048 /* ClaudeMonitor */,
+				E7EAF6DB2FBBA8F80009D048 /* ClaudeMonitorWidget */,
+				E774E1082FBBBDDA00A14A6B /* ClaudeMonitorWatch Watch App */,
+				E774E1202FBD920300A14A6B /* ClaudeMonitorWatchWidget */,
+				E7EAF6D62FBBA8F80009D048 /* Frameworks */,
+				E7EAF6A22FBB3D5E0009D048 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E7EAF6A22FBB3D5E0009D048 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E7EAF6A12FBB3D5E0009D048 /* ClaudeMonitor.app */,
+				E7EAF6D52FBBA8F80009D048 /* ClaudeMonitorWidgetExtension.appex */,
+				E774E1072FBBBDDA00A14A6B /* ClaudeMonitorWatch Watch App.app */,
+				E774E11D2FBD920300A14A6B /* ClaudeMonitorWatchWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E7EAF6D62FBBA8F80009D048 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E7EAF6D72FBBA8F80009D048 /* WidgetKit.framework */,
+				E7EAF6D92FBBA8F80009D048 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E774E1062FBBBDDA00A14A6B /* ClaudeMonitorWatch Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E774E1122FBBBDDB00A14A6B /* Build configuration list for PBXNativeTarget "ClaudeMonitorWatch Watch App" */;
+			buildPhases = (
+				E774E1032FBBBDDA00A14A6B /* Sources */,
+				E774E1042FBBBDDA00A14A6B /* Frameworks */,
+				E774E1052FBBBDDA00A14A6B /* Resources */,
+				E774E12F2FBD920500A14A6B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E774E1292FBD920500A14A6B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E774E1082FBBBDDA00A14A6B /* ClaudeMonitorWatch Watch App */,
+			);
+			name = "ClaudeMonitorWatch Watch App";
+			packageProductDependencies = (
+			);
+			productName = "ClaudeMonitorWatch Watch App";
+			productReference = E774E1072FBBBDDA00A14A6B /* ClaudeMonitorWatch Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E774E11C2FBD920300A14A6B /* ClaudeMonitorWatchWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E774E12C2FBD920500A14A6B /* Build configuration list for PBXNativeTarget "ClaudeMonitorWatchWidgetExtension" */;
+			buildPhases = (
+				E774E1192FBD920300A14A6B /* Sources */,
+				E774E11A2FBD920300A14A6B /* Frameworks */,
+				E774E11B2FBD920300A14A6B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E774E1202FBD920300A14A6B /* ClaudeMonitorWatchWidget */,
+			);
+			name = ClaudeMonitorWatchWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = ClaudeMonitorWatchWidgetExtension;
+			productReference = E774E11D2FBD920300A14A6B /* ClaudeMonitorWatchWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E7EAF6A02FBB3D5E0009D048 /* ClaudeMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E7EAF6AC2FBB3D600009D048 /* Build configuration list for PBXNativeTarget "ClaudeMonitor" */;
+			buildPhases = (
+				E7EAF69D2FBB3D5E0009D048 /* Sources */,
+				E7EAF69E2FBB3D5E0009D048 /* Frameworks */,
+				E7EAF69F2FBB3D5E0009D048 /* Resources */,
+				E7EAF6EA2FBBA8F90009D048 /* Embed Foundation Extensions */,
+				E774E1152FBBBDDB00A14A6B /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E7EAF6E42FBBA8F90009D048 /* PBXTargetDependency */,
+				E774E1102FBBBDDB00A14A6B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E7EAF6A32FBB3D5E0009D048 /* ClaudeMonitor */,
+			);
+			name = ClaudeMonitor;
+			packageProductDependencies = (
+			);
+			productName = ClaudeMonitor;
+			productReference = E7EAF6A12FBB3D5E0009D048 /* ClaudeMonitor.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E7EAF6D42FBBA8F80009D048 /* ClaudeMonitorWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E7EAF6E72FBBA8F90009D048 /* Build configuration list for PBXNativeTarget "ClaudeMonitorWidgetExtension" */;
+			buildPhases = (
+				E7EAF6D12FBBA8F80009D048 /* Sources */,
+				E7EAF6D22FBBA8F80009D048 /* Frameworks */,
+				E7EAF6D32FBBA8F80009D048 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E7EAF6DB2FBBA8F80009D048 /* ClaudeMonitorWidget */,
+			);
+			name = ClaudeMonitorWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = ClaudeMonitorWidgetExtension;
+			productReference = E7EAF6D52FBBA8F80009D048 /* ClaudeMonitorWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E7EAF6992FBB3D5E0009D048 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					E774E1062FBBBDDA00A14A6B = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					E774E11C2FBD920300A14A6B = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					E7EAF6A02FBB3D5E0009D048 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					E7EAF6D42FBBA8F80009D048 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+				};
+			};
+			buildConfigurationList = E7EAF69C2FBB3D5E0009D048 /* Build configuration list for PBXProject "ClaudeMonitor" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E7EAF6982FBB3D5E0009D048;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E7EAF6A22FBB3D5E0009D048 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E7EAF6A02FBB3D5E0009D048 /* ClaudeMonitor */,
+				E7EAF6D42FBBA8F80009D048 /* ClaudeMonitorWidgetExtension */,
+				E774E1062FBBBDDA00A14A6B /* ClaudeMonitorWatch Watch App */,
+				E774E11C2FBD920300A14A6B /* ClaudeMonitorWatchWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E774E1052FBBBDDA00A14A6B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E774E11B2FBD920300A14A6B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7EAF69F2FBB3D5E0009D048 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7EAF6D32FBBA8F80009D048 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E774E1032FBBBDDA00A14A6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E774E1192FBD920300A14A6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7EAF69D2FBB3D5E0009D048 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7EAF6D12FBBA8F80009D048 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E774E1102FBBBDDB00A14A6B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E774E1062FBBBDDA00A14A6B /* ClaudeMonitorWatch Watch App */;
+			targetProxy = E774E10F2FBBBDDB00A14A6B /* PBXContainerItemProxy */;
+		};
+		E774E1292FBD920500A14A6B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E774E11C2FBD920300A14A6B /* ClaudeMonitorWatchWidgetExtension */;
+			targetProxy = E774E1282FBD920500A14A6B /* PBXContainerItemProxy */;
+		};
+		E7EAF6E42FBBA8F90009D048 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E7EAF6D42FBBA8F80009D048 /* ClaudeMonitorWidgetExtension */;
+			targetProxy = E7EAF6E32FBBA8F90009D048 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E774E1132FBBBDDB00A14A6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "ClaudeMonitorWatch Watch App/ClaudeMonitorWatch Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ClaudeMonitorWatch;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.example.ClaudeMonitor;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ClaudeMonitor.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.6;
+			};
+			name = Debug;
+		};
+		E774E1142FBBBDDB00A14A6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "ClaudeMonitorWatch Watch App/ClaudeMonitorWatch Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ClaudeMonitorWatch;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.example.ClaudeMonitor;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ClaudeMonitor.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.6;
+			};
+			name = Release;
+		};
+		E774E12D2FBD920500A14A6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ClaudeMonitorWatchWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClaudeMonitorWatchWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ClaudeMonitorWatchWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ClaudeMonitor.watchkitapp.ClaudeMonitorWatchWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.6;
+			};
+			name = Debug;
+		};
+		E774E12E2FBD920500A14A6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ClaudeMonitorWatchWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClaudeMonitorWatchWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ClaudeMonitorWatchWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ClaudeMonitor.watchkitapp.ClaudeMonitorWatchWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.6;
+			};
+			name = Release;
+		};
+		E7EAF6AA2FBB3D600009D048 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E7EAF6AB2FBB3D600009D048 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E7EAF6AD2FBB3D600009D048 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ClaudeMonitor/ClaudeMonitor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClaudeMonitor/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ClaudeMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E7EAF6AE2FBB3D600009D048 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ClaudeMonitor/ClaudeMonitor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClaudeMonitor/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ClaudeMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E7EAF6E82FBBA8F90009D048 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ClaudeMonitorWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClaudeMonitorWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ClaudeMonitorWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ClaudeMonitor.ClaudeMonitorWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E7EAF6E92FBBA8F90009D048 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ClaudeMonitorWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ClaudeMonitorWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ClaudeMonitorWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ClaudeMonitor.ClaudeMonitorWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E774E1122FBBBDDB00A14A6B /* Build configuration list for PBXNativeTarget "ClaudeMonitorWatch Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E774E1132FBBBDDB00A14A6B /* Debug */,
+				E774E1142FBBBDDB00A14A6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E774E12C2FBD920500A14A6B /* Build configuration list for PBXNativeTarget "ClaudeMonitorWatchWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E774E12D2FBD920500A14A6B /* Debug */,
+				E774E12E2FBD920500A14A6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E7EAF69C2FBB3D5E0009D048 /* Build configuration list for PBXProject "ClaudeMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E7EAF6AA2FBB3D600009D048 /* Debug */,
+				E7EAF6AB2FBB3D600009D048 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E7EAF6AC2FBB3D600009D048 /* Build configuration list for PBXNativeTarget "ClaudeMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E7EAF6AD2FBB3D600009D048 /* Debug */,
+				E7EAF6AE2FBB3D600009D048 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E7EAF6E72FBBA8F90009D048 /* Build configuration list for PBXNativeTarget "ClaudeMonitorWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E7EAF6E82FBBA8F90009D048 /* Debug */,
+				E7EAF6E92FBBA8F90009D048 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E7EAF6992FBB3D5E0009D048 /* Project object */;
+}
